@@ -34,5 +34,3 @@ brew "hashicorp/tap/terraform"
 # AeroSpace is an i3-like tiling window manager for macOS
 cask "nikitabobko/tap/aerospace", trusted: true
 cask "font-geist-mono-nerd-font"
-# Keyboard customiser
-cask "karabiner-elements"

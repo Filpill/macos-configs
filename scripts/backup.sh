@@ -12,7 +12,6 @@ REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # Source paths (must live under $HOME so the relative path can be mirrored).
 CONFIGS=(
   "$HOME/.config/aerospace/aerospace.toml"
-  "$HOME/.config/karabiner/karabiner.json"
   "$HOME/.config/snowflake/config.toml"
   "$HOME/.zshrc"
   "$HOME/.zshenv"

@@ -67,7 +67,6 @@ A logout may be needed if `activateSettings -u` doesn't make them live.
 ## Tracked files
 
 - `.config/aerospace/aerospace.toml`
-- `.config/karabiner/karabiner.json`
 - `.config/snowflake/config.toml`
 - `.config/lf/lfrc`, `.config/lf/cleaner.sh`, `.config/lf/previewer.sh`
 - `.zshrc`, `.zshenv`, `.zprofile`
